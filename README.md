@@ -118,7 +118,7 @@ This repository holds Mosaic Browser's releases: the installer, its checksums an
 - **Keyboard shortcuts**: every command and its keys, each to change (click it and press new keys), add to, take away or put back.
 - **Privacy and security**: clearing browsing data, shields, always using secure connections, fingerprinting protection (Off, Standard or Strict), secure DNS, Google Safe Browsing, and playing protected content (DRM).
 - **Ad blocking**: your security level, shields on or off, the filter list catalogue and how often it updates, lists you've added, your own filters, and tracking protection.
-- **Site settings**: each site you've changed something for, with its cookies to see and delete.
+- **Site settings**: each site you've changed something for, with its cookies to see and delete, and your own ad blocking filters that name it, each to remove.
 - **Languages**: the display language, and spell check and its languages.
 - **Downloads**: where they go, or ask each time; and for torrents, how long to keep sharing once one's downloaded (until as much is shared as downloaded, not at all, or until you stop it), and download and upload speed limits.
 - **New tab page**: the background picture, its blur, frosted panels, and whether it's animated as it opens.
