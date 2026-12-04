@@ -1,0 +1,15 @@
+{
+  "name": "mosaic-browser-docs",
+  "private": true,
+  "description": "Mosaic Browser's documentation site: the pages in docs/, built with VitePress.",
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "docs:publish": "node scripts/publish-docs.mjs"
+  },
+  "devDependencies": {
+    "vitepress": "1.6.4"
+  }
+}

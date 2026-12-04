@@ -4,6 +4,8 @@ A browser for Windows, built on Firefox for heavy multitasking and for security.
 
 This repository holds Mosaic Browser's releases: the installer, its checksums and the release notes. **[Download the latest release](https://github.com/nikolozdolidze/mosaic-browser-releases/releases/latest).**
 
+**[The documentation](https://nikolozdolidze.github.io/mosaic-browser-releases/)** has every feature on a page of its own: getting started, tabs and windows, privacy and security, passwords, everyday browsing, and a reference of every setting and keyboard shortcut. Its pages are in [`docs/`](docs).
+
 - [What it does](#what-it-does)
   - [Many pages at once](#many-pages-at-once)
   - [Privacy and security](#privacy-and-security)
